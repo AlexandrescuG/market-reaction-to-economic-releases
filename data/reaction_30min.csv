@@ -1,0 +1,177 @@
+event_id,event,country,instrument,instrument_name,releases,median_ratio,releases_above_normal,min_ratio,max_ratio,first_release,last_release
+us-nfp,US jobs report (Non-Farm Payrolls),US,USDCAD,USD/CAD,7,8.64,6,0.77,15.27,2026-06-05,2026-12-04
+us-nfp,US jobs report (Non-Farm Payrolls),US,AUDUSD,AUD/USD,7,6.65,7,1.86,9.68,2026-06-05,2026-12-04
+us-nfp,US jobs report (Non-Farm Payrolls),US,GBPUSD,GBP/USD,7,6.37,7,4.75,13.0,2026-06-05,2026-12-04
+us-nfp,US jobs report (Non-Farm Payrolls),US,NZDUSD,NZD/USD,7,5.82,7,4.14,11.58,2026-06-05,2026-12-04
+us-nfp,US jobs report (Non-Farm Payrolls),US,USDJPY,USD/JPY,12,5.8,10,0.09,18.02,2026-01-09,2026-12-04
+us-nfp,US jobs report (Non-Farm Payrolls),US,DXY,US Dollar Index,7,5.71,7,3.45,12.14,2026-06-05,2026-12-04
+us-nfp,US jobs report (Non-Farm Payrolls),US,USDCHF,USD/CHF,7,5.4,7,3.48,9.48,2026-06-05,2026-12-04
+us-nfp,US jobs report (Non-Farm Payrolls),US,SILVER,Silver,7,5.38,7,1.6,7.41,2026-06-05,2026-12-04
+us-nfp,US jobs report (Non-Farm Payrolls),US,GOLD,Gold,11,5.26,10,0.16,11.96,2026-01-09,2026-12-04
+us-nfp,US jobs report (Non-Farm Payrolls),US,EURUSD,EUR/USD,12,4.14,9,0.26,12.11,2026-01-09,2026-12-04
+us-nfp,US jobs report (Non-Farm Payrolls),US,USDZAR,USD/ZAR,12,4.04,9,0.19,8.76,2026-01-09,2026-12-04
+us-nfp,US jobs report (Non-Farm Payrolls),US,NASDAQ,Nasdaq 100,7,2.84,5,0.16,5.73,2026-06-05,2026-12-04
+us-nfp,US jobs report (Non-Farm Payrolls),US,EURGBP,EUR/GBP,7,2.77,6,1.0,4.95,2026-06-05,2026-12-04
+us-nfp,US jobs report (Non-Farm Payrolls),US,DJI,Dow Jones,7,2.2,5,0.12,6.38,2026-06-05,2026-12-04
+us-nfp,US jobs report (Non-Farm Payrolls),US,WTI,WTI crude oil,7,1.71,4,0.32,2.77,2026-06-05,2026-12-04
+us-nfp,US jobs report (Non-Farm Payrolls),US,SPX,S&P 500,7,1.67,5,0.82,7.08,2026-06-05,2026-12-04
+us-nfp,US jobs report (Non-Farm Payrolls),US,BTC,Bitcoin,6,1.57,6,1.07,16.42,2026-07-02,2026-12-04
+us-cpi,US inflation (CPI),US,AUDUSD,AUD/USD,6,5.47,5,0.54,10.84,2026-06-10,2026-12-10
+us-cpi,US inflation (CPI),US,NZDUSD,NZD/USD,6,5.43,6,1.49,7.59,2026-06-10,2026-12-10
+us-cpi,US inflation (CPI),US,SPX,S&P 500,6,4.16,5,0.86,11.83,2026-06-10,2026-12-10
+us-cpi,US inflation (CPI),US,DJI,Dow Jones,6,3.61,5,0.56,10.47,2026-06-10,2026-12-10
+us-cpi,US inflation (CPI),US,SILVER,Silver,6,3.6,5,0.45,8.25,2026-06-10,2026-12-10
+us-cpi,US inflation (CPI),US,GBPUSD,GBP/USD,6,3.35,5,0.09,11.57,2026-06-10,2026-12-10
+us-cpi,US inflation (CPI),US,EURGBP,EUR/GBP,6,2.74,5,0.22,11.47,2026-06-10,2026-12-10
+us-cpi,US inflation (CPI),US,NASDAQ,Nasdaq 100,6,2.56,5,0.37,9.33,2026-06-10,2026-12-10
+us-cpi,US inflation (CPI),US,WTI,WTI crude oil,6,2.52,6,1.06,3.38,2026-06-10,2026-12-10
+us-cpi,US inflation (CPI),US,DXY,US Dollar Index,7,2.43,7,1.25,15.86,2026-05-12,2026-12-10
+us-cpi,US inflation (CPI),US,USDCHF,USD/CHF,6,2.37,4,0.07,13.32,2026-06-10,2026-12-10
+us-cpi,US inflation (CPI),US,USDJPY,USD/JPY,11,2.25,7,0.22,7.49,2026-01-13,2026-12-10
+us-cpi,US inflation (CPI),US,USDCAD,USD/CAD,6,1.94,4,0.12,11.68,2026-06-10,2026-12-10
+us-cpi,US inflation (CPI),US,EURUSD,EUR/USD,11,1.7,8,0.61,16.51,2026-01-13,2026-12-10
+us-cpi,US inflation (CPI),US,USDZAR,USD/ZAR,11,1.14,6,0.19,8.79,2026-01-13,2026-12-10
+us-cpi,US inflation (CPI),US,GOLD,Gold,11,1.12,6,0.42,9.77,2026-01-13,2026-12-10
+us-fed-rate,Fed interest rate decision,US,USDZAR,USD/ZAR,8,14.49,8,1.69,21.55,2026-01-28,2026-12-09
+us-fed-rate,Fed interest rate decision,US,EURUSD,EUR/USD,8,7.41,7,0.33,19.5,2026-01-28,2026-12-09
+us-fed-rate,Fed interest rate decision,US,GOLD,Gold,8,6.24,7,0.88,19.78,2026-01-28,2026-12-09
+us-fed-rate,Fed interest rate decision,US,USDJPY,USD/JPY,8,5.49,8,1.49,16.62,2026-01-28,2026-12-09
+us-ppi,US producer prices (PPI),US,GBPUSD,GBP/USD,7,3.49,5,0.24,5.44,2026-06-11,2026-12-15
+us-ppi,US producer prices (PPI),US,AUDUSD,AUD/USD,7,3.38,6,0.39,5.12,2026-06-11,2026-12-15
+us-ppi,US producer prices (PPI),US,BTC,Bitcoin,6,3.21,5,0.06,7.29,2026-07-15,2026-12-15
+us-ppi,US producer prices (PPI),US,NZDUSD,NZD/USD,7,2.62,7,1.19,3.92,2026-06-11,2026-12-15
+us-ppi,US producer prices (PPI),US,USDCHF,USD/CHF,7,2.14,6,1.0,3.64,2026-06-11,2026-12-15
+us-ppi,US producer prices (PPI),US,SILVER,Silver,7,1.85,5,0.16,5.1,2026-06-11,2026-12-15
+us-ppi,US producer prices (PPI),US,SPX,S&P 500,7,1.82,5,0.48,5.0,2026-06-11,2026-12-15
+us-ppi,US producer prices (PPI),US,GOLD,Gold,13,1.6,9,0.05,3.63,2026-01-14,2026-12-15
+us-ppi,US producer prices (PPI),US,NASDAQ,Nasdaq 100,7,1.5,5,0.23,5.24,2026-06-11,2026-12-15
+us-ppi,US producer prices (PPI),US,DJI,Dow Jones,7,1.37,6,0.72,2.61,2026-06-11,2026-12-15
+us-ppi,US producer prices (PPI),US,WTI,WTI crude oil,7,1.32,6,0.29,2.33,2026-06-11,2026-12-15
+us-ppi,US producer prices (PPI),US,DXY,US Dollar Index,8,1.21,4,0.17,3.43,2026-05-13,2026-12-15
+us-ppi,US producer prices (PPI),US,EURGBP,EUR/GBP,7,1.17,4,0.06,3.58,2026-06-11,2026-12-15
+us-ppi,US producer prices (PPI),US,EURUSD,EUR/USD,13,0.96,6,0.18,4.37,2026-01-14,2026-12-15
+us-ppi,US producer prices (PPI),US,USDZAR,USD/ZAR,13,0.88,5,0.15,2.87,2026-01-14,2026-12-15
+us-ppi,US producer prices (PPI),US,USDCAD,USD/CAD,7,0.71,3,0.29,3.79,2026-06-11,2026-12-15
+us-ppi,US producer prices (PPI),US,USDJPY,USD/JPY,13,0.53,4,0.02,3.0,2026-01-14,2026-12-15
+us-retail-sales,US retail sales,US,DXY,US Dollar Index,7,1.43,5,0.64,3.0,2026-05-14,2026-11-17
+us-retail-sales,US retail sales,US,GBPUSD,GBP/USD,6,1.29,4,0.26,3.49,2026-06-17,2026-11-17
+us-retail-sales,US retail sales,US,USDJPY,USD/JPY,11,1.22,6,0.24,5.86,2026-01-14,2026-11-17
+us-retail-sales,US retail sales,US,NZDUSD,NZD/USD,6,1.2,3,0.46,3.62,2026-06-17,2026-11-17
+us-retail-sales,US retail sales,US,EURUSD,EUR/USD,11,1.11,6,0.07,2.81,2026-01-14,2026-11-17
+us-retail-sales,US retail sales,US,AUDUSD,AUD/USD,6,1.1,4,0.14,3.67,2026-06-17,2026-11-17
+us-retail-sales,US retail sales,US,USDCHF,USD/CHF,6,1.08,3,0.04,3.42,2026-06-17,2026-11-17
+us-retail-sales,US retail sales,US,USDZAR,USD/ZAR,11,1.06,6,0.04,2.85,2026-01-14,2026-11-17
+us-retail-sales,US retail sales,US,USDCAD,USD/CAD,6,1.05,3,0.21,1.88,2026-06-17,2026-11-17
+us-retail-sales,US retail sales,US,EURGBP,EUR/GBP,6,0.93,3,0.24,3.58,2026-06-17,2026-11-17
+us-retail-sales,US retail sales,US,SILVER,Silver,6,0.91,2,0.25,2.26,2026-06-17,2026-11-17
+us-retail-sales,US retail sales,US,GOLD,Gold,11,0.87,5,0.12,3.86,2026-01-14,2026-11-17
+us-retail-sales,US retail sales,US,WTI,WTI crude oil,6,0.83,3,0.29,2.86,2026-06-17,2026-11-17
+us-retail-sales,US retail sales,US,SPX,S&P 500,6,0.69,1,0.05,1.33,2026-06-17,2026-11-17
+us-retail-sales,US retail sales,US,NASDAQ,Nasdaq 100,6,0.62,1,0.16,1.5,2026-06-17,2026-11-17
+us-retail-sales,US retail sales,US,DJI,Dow Jones,6,0.58,1,0.29,1.51,2026-06-17,2026-11-17
+us-core-pce,US core PCE price index,US,EURGBP,EUR/GBP,7,3.76,5,0.63,7.74,2026-05-28,2026-11-25
+us-core-pce,US core PCE price index,US,NZDUSD,NZD/USD,7,3.22,5,0.26,6.62,2026-05-28,2026-11-25
+us-core-pce,US core PCE price index,US,NASDAQ,Nasdaq 100,7,2.93,6,0.75,3.35,2026-05-28,2026-11-25
+us-core-pce,US core PCE price index,US,SILVER,Silver,7,2.61,6,0.45,3.99,2026-05-28,2026-11-25
+us-core-pce,US core PCE price index,US,SPX,S&P 500,7,2.33,5,0.19,3.35,2026-05-28,2026-11-25
+us-core-pce,US core PCE price index,US,BTC,Bitcoin,6,2.18,4,0.32,12.16,2026-06-25,2026-11-25
+us-core-pce,US core PCE price index,US,AUDUSD,AUD/USD,7,2.05,7,1.08,4.25,2026-05-28,2026-11-25
+us-core-pce,US core PCE price index,US,DXY,US Dollar Index,7,2.0,7,1.08,4.71,2026-05-28,2026-11-25
+us-core-pce,US core PCE price index,US,USDCHF,USD/CHF,7,1.63,6,0.16,3.84,2026-05-28,2026-11-25
+us-core-pce,US core PCE price index,US,USDJPY,USD/JPY,12,1.55,8,0.39,5.0,2026-01-22,2026-11-25
+us-core-pce,US core PCE price index,US,DJI,Dow Jones,7,1.5,5,0.57,3.23,2026-05-28,2026-11-25
+us-core-pce,US core PCE price index,US,WTI,WTI crude oil,7,1.5,5,0.15,2.18,2026-05-28,2026-11-25
+us-core-pce,US core PCE price index,US,GOLD,Gold,12,1.37,8,0.51,5.35,2026-01-22,2026-11-25
+us-core-pce,US core PCE price index,US,USDZAR,USD/ZAR,12,1.33,7,0.04,5.44,2026-01-22,2026-11-25
+us-core-pce,US core PCE price index,US,EURUSD,EUR/USD,12,1.2,8,0.22,3.88,2026-01-22,2026-11-25
+us-core-pce,US core PCE price index,US,GBPUSD,GBP/USD,7,1.17,6,0.51,4.98,2026-05-28,2026-11-25
+us-core-pce,US core PCE price index,US,USDCAD,USD/CAD,7,0.69,3,0.02,3.79,2026-05-28,2026-11-25
+us-gdp,US GDP,US,EURGBP,EUR/GBP,7,3.76,5,0.63,7.74,2026-05-28,2026-11-25
+us-gdp,US GDP,US,NZDUSD,NZD/USD,7,3.22,5,0.26,6.62,2026-05-28,2026-11-25
+us-gdp,US GDP,US,NASDAQ,Nasdaq 100,7,2.93,6,0.75,3.35,2026-05-28,2026-11-25
+us-gdp,US GDP,US,SILVER,Silver,7,2.61,6,0.45,3.99,2026-05-28,2026-11-25
+us-gdp,US GDP,US,SPX,S&P 500,7,2.33,5,0.19,3.35,2026-05-28,2026-11-25
+us-gdp,US GDP,US,BTC,Bitcoin,6,2.18,4,0.32,12.16,2026-06-25,2026-11-25
+us-gdp,US GDP,US,AUDUSD,AUD/USD,7,2.05,7,1.08,4.25,2026-05-28,2026-11-25
+us-gdp,US GDP,US,DXY,US Dollar Index,7,2.0,7,1.08,4.71,2026-05-28,2026-11-25
+us-gdp,US GDP,US,USDCHF,USD/CHF,7,1.63,6,0.16,3.84,2026-05-28,2026-11-25
+us-gdp,US GDP,US,USDJPY,USD/JPY,12,1.55,8,0.03,5.0,2026-01-22,2026-11-25
+us-gdp,US GDP,US,DJI,Dow Jones,7,1.5,5,0.57,3.23,2026-05-28,2026-11-25
+us-gdp,US GDP,US,WTI,WTI crude oil,7,1.5,5,0.15,2.18,2026-05-28,2026-11-25
+us-gdp,US GDP,US,GOLD,Gold,12,1.37,8,0.51,5.35,2026-01-22,2026-11-25
+us-gdp,US GDP,US,USDZAR,USD/ZAR,12,1.33,7,0.04,5.44,2026-01-22,2026-11-25
+us-gdp,US GDP,US,GBPUSD,GBP/USD,7,1.17,6,0.51,4.98,2026-05-28,2026-11-25
+us-gdp,US GDP,US,EURUSD,EUR/USD,12,1.12,7,0.22,3.88,2026-01-22,2026-11-25
+us-gdp,US GDP,US,USDCAD,USD/CAD,7,0.69,3,0.02,3.79,2026-05-28,2026-11-25
+us-jobless-claims,US initial jobless claims,US,EURGBP,EUR/GBP,30,1.94,21,0.06,7.74,2026-05-28,2026-12-17
+us-jobless-claims,US initial jobless claims,US,USDCHF,USD/CHF,30,1.82,24,0.29,5.92,2026-05-28,2026-12-17
+us-jobless-claims,US initial jobless claims,US,SILVER,Silver,31,1.59,20,0.18,5.38,2026-05-21,2026-12-17
+us-jobless-claims,US initial jobless claims,US,BTC,Bitcoin,26,1.57,19,0.1,7.29,2026-06-25,2026-12-17
+us-jobless-claims,US initial jobless claims,US,GBPUSD,GBP/USD,30,1.44,20,0.1,13.0,2026-05-28,2026-12-17
+us-jobless-claims,US initial jobless claims,US,GOLD,Gold,51,1.42,34,0.1,7.03,2025-12-31,2026-12-17
+us-jobless-claims,US initial jobless claims,US,AUDUSD,AUD/USD,30,1.42,20,0.05,9.68,2026-05-28,2026-12-17
+us-jobless-claims,US initial jobless claims,US,NZDUSD,NZD/USD,30,1.36,18,0.06,7.92,2026-05-28,2026-12-17
+us-jobless-claims,US initial jobless claims,US,NASDAQ,Nasdaq 100,31,1.32,18,0.0,5.24,2026-05-21,2026-12-17
+us-jobless-claims,US initial jobless claims,US,USDZAR,USD/ZAR,51,1.32,30,0.04,7.05,2025-12-31,2026-12-17
+us-jobless-claims,US initial jobless claims,US,DXY,US Dollar Index,32,1.3,19,0.09,11.0,2026-05-14,2026-12-17
+us-jobless-claims,US initial jobless claims,US,USDJPY,USD/JPY,51,1.29,31,0.03,7.18,2025-12-31,2026-12-17
+us-jobless-claims,US initial jobless claims,US,USDCAD,USD/CAD,30,1.25,19,0.02,6.04,2026-05-28,2026-12-17
+us-jobless-claims,US initial jobless claims,US,SPX,S&P 500,31,1.2,18,0.05,5.0,2026-05-21,2026-12-17
+us-jobless-claims,US initial jobless claims,US,DJI,Dow Jones,31,1.05,16,0.0,4.4,2026-05-21,2026-12-17
+us-jobless-claims,US initial jobless claims,US,WTI,WTI crude oil,31,1.04,16,0.0,4.24,2026-05-21,2026-12-17
+us-jobless-claims,US initial jobless claims,US,EURUSD,EUR/USD,51,1.0,24,0.0,12.11,2025-12-31,2026-12-17
+us-crude-stocks,US crude oil inventories (EIA),US,BTC,Bitcoin,26,1.54,16,0.22,3.75,2026-06-24,2026-12-16
+us-crude-stocks,US crude oil inventories (EIA),US,SILVER,Silver,30,1.33,17,0.1,4.01,2026-05-28,2026-12-16
+us-crude-stocks,US crude oil inventories (EIA),US,USDZAR,USD/ZAR,52,1.32,30,0.02,4.53,2025-12-30,2026-12-16
+us-crude-stocks,US crude oil inventories (EIA),US,DXY,US Dollar Index,32,1.18,17,0.17,3.38,2026-05-13,2026-12-16
+us-crude-stocks,US crude oil inventories (EIA),US,USDCHF,USD/CHF,30,1.18,17,0.03,5.36,2026-05-28,2026-12-16
+us-crude-stocks,US crude oil inventories (EIA),US,NASDAQ,Nasdaq 100,30,1.17,19,0.02,4.29,2026-05-28,2026-12-16
+us-crude-stocks,US crude oil inventories (EIA),US,GBPUSD,GBP/USD,30,1.15,17,0.0,5.48,2026-05-28,2026-12-16
+us-crude-stocks,US crude oil inventories (EIA),US,USDJPY,USD/JPY,52,1.14,29,0.04,7.49,2025-12-30,2026-12-16
+us-crude-stocks,US crude oil inventories (EIA),US,WTI,WTI crude oil,30,1.13,16,0.0,6.85,2026-05-28,2026-12-16
+us-crude-stocks,US crude oil inventories (EIA),US,GOLD,Gold,52,1.05,29,0.02,5.26,2025-12-30,2026-12-16
+us-crude-stocks,US crude oil inventories (EIA),US,EURGBP,EUR/GBP,30,1.04,15,0.09,7.74,2026-05-28,2026-12-16
+us-crude-stocks,US crude oil inventories (EIA),US,AUDUSD,AUD/USD,30,1.03,15,0.11,5.19,2026-05-28,2026-12-16
+us-crude-stocks,US crude oil inventories (EIA),US,USDCAD,USD/CAD,30,1.0,15,0.02,5.43,2026-05-28,2026-12-16
+us-crude-stocks,US crude oil inventories (EIA),US,EURUSD,EUR/USD,52,0.97,25,0.04,3.87,2025-12-30,2026-12-16
+us-crude-stocks,US crude oil inventories (EIA),US,SPX,S&P 500,30,0.92,13,0.02,5.18,2026-05-28,2026-12-16
+us-crude-stocks,US crude oil inventories (EIA),US,NZDUSD,NZD/USD,30,0.88,11,0.1,3.19,2026-05-28,2026-12-16
+us-crude-stocks,US crude oil inventories (EIA),US,DJI,Dow Jones,30,0.79,12,0.05,6.19,2026-05-28,2026-12-16
+eu-cpi,Euro area inflation (CPI),EU,SILVER,Silver,14,1.46,9,0.03,2.7,2026-06-02,2026-12-17
+eu-cpi,Euro area inflation (CPI),EU,GOLD,Gold,24,1.39,16,0.03,26.77,2026-01-07,2026-12-17
+eu-cpi,Euro area inflation (CPI),EU,SPX,S&P 500,14,1.24,9,0.0,7.07,2026-06-02,2026-12-17
+eu-cpi,Euro area inflation (CPI),EU,EURGBP,EUR/GBP,14,1.22,8,0.0,5.5,2026-06-02,2026-12-17
+eu-cpi,Euro area inflation (CPI),EU,USDCAD,USD/CAD,14,1.09,7,0.16,2.74,2026-06-02,2026-12-17
+eu-cpi,Euro area inflation (CPI),EU,NASDAQ,Nasdaq 100,14,1.0,7,0.0,5.86,2026-06-02,2026-12-17
+eu-cpi,Euro area inflation (CPI),EU,USDZAR,USD/ZAR,24,1.0,12,0.09,4.62,2026-01-07,2026-12-17
+eu-cpi,Euro area inflation (CPI),EU,BTC,Bitcoin,12,1.0,6,0.21,3.06,2026-07-01,2026-12-17
+eu-cpi,Euro area inflation (CPI),EU,EURUSD,EUR/USD,24,0.98,11,0.1,3.9,2026-01-07,2026-12-17
+eu-cpi,Euro area inflation (CPI),EU,AUDUSD,AUD/USD,14,0.97,7,0.14,3.75,2026-06-02,2026-12-17
+eu-cpi,Euro area inflation (CPI),EU,USDJPY,USD/JPY,24,0.96,11,0.09,25.7,2026-01-07,2026-12-17
+eu-cpi,Euro area inflation (CPI),EU,USDCHF,USD/CHF,14,0.94,7,0.24,5.53,2026-06-02,2026-12-17
+eu-cpi,Euro area inflation (CPI),EU,GBPUSD,GBP/USD,14,0.92,6,0.08,2.52,2026-06-02,2026-12-17
+eu-cpi,Euro area inflation (CPI),EU,NZDUSD,NZD/USD,14,0.84,7,0.13,3.73,2026-06-02,2026-12-17
+eu-cpi,Euro area inflation (CPI),EU,DXY,US Dollar Index,15,0.8,5,0.0,8.25,2026-05-20,2026-12-17
+eu-cpi,Euro area inflation (CPI),EU,WTI,WTI crude oil,14,0.78,6,0.04,6.05,2026-06-02,2026-12-17
+eu-cpi,Euro area inflation (CPI),EU,DJI,Dow Jones,14,0.63,6,0.07,5.96,2026-06-02,2026-12-17
+gb-cpi,UK inflation (CPI),GB,EURGBP,EUR/GBP,7,7.77,7,2.28,11.92,2026-06-17,2026-12-16
+gb-cpi,UK inflation (CPI),GB,GBPUSD,GBP/USD,7,2.91,5,0.03,4.8,2026-06-17,2026-12-16
+gb-cpi,UK inflation (CPI),GB,USDCAD,USD/CAD,7,1.41,5,0.03,2.3,2026-06-17,2026-12-16
+gb-cpi,UK inflation (CPI),GB,AUDUSD,AUD/USD,7,1.34,4,0.25,2.26,2026-06-17,2026-12-16
+gb-cpi,UK inflation (CPI),GB,BTC,Bitcoin,6,1.05,3,0.53,1.86,2026-07-22,2026-12-16
+gb-cpi,UK inflation (CPI),GB,USDZAR,USD/ZAR,12,1.02,6,0.5,5.12,2026-01-21,2026-12-16
+gb-cpi,UK inflation (CPI),GB,WTI,WTI crude oil,7,1.0,3,0.56,4.24,2026-06-17,2026-12-16
+gb-cpi,UK inflation (CPI),GB,SILVER,Silver,7,0.93,3,0.13,2.5,2026-06-17,2026-12-16
+gb-cpi,UK inflation (CPI),GB,GOLD,Gold,12,0.9,5,0.07,4.33,2026-01-21,2026-12-16
+gb-cpi,UK inflation (CPI),GB,DXY,US Dollar Index,8,0.86,3,0.29,2.67,2026-05-20,2026-12-16
+gb-cpi,UK inflation (CPI),GB,EURUSD,EUR/USD,12,0.7,5,0.12,3.54,2026-01-21,2026-12-16
+gb-cpi,UK inflation (CPI),GB,DJI,Dow Jones,7,0.62,2,0.32,2.82,2026-06-17,2026-12-16
+gb-cpi,UK inflation (CPI),GB,NASDAQ,Nasdaq 100,7,0.55,3,0.03,4.39,2026-06-17,2026-12-16
+gb-cpi,UK inflation (CPI),GB,NZDUSD,NZD/USD,7,0.55,3,0.0,2.61,2026-06-17,2026-12-16
+gb-cpi,UK inflation (CPI),GB,USDJPY,USD/JPY,12,0.51,4,0.26,6.43,2026-01-21,2026-12-16
+gb-cpi,UK inflation (CPI),GB,SPX,S&P 500,7,0.38,2,0.06,4.27,2026-06-17,2026-12-16
+gb-cpi,UK inflation (CPI),GB,USDCHF,USD/CHF,7,0.31,1,0.08,2.56,2026-06-17,2026-12-16
+gb-boe-rate,Bank of England rate decision,GB,USDJPY,USD/JPY,8,2.5,6,0.4,20.74,2026-02-05,2026-12-17
+gb-boe-rate,Bank of England rate decision,GB,USDZAR,USD/ZAR,8,2.22,7,0.15,3.35,2026-02-05,2026-12-17
+gb-boe-rate,Bank of England rate decision,GB,GOLD,Gold,8,0.8,4,0.13,1.62,2026-02-05,2026-12-17
+gb-boe-rate,Bank of England rate decision,GB,EURUSD,EUR/USD,8,0.61,3,0.29,2.0,2026-02-05,2026-12-17

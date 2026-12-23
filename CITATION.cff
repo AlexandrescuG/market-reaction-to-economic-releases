@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Market reaction to economic releases"
+authors:
+  - name: "SBF Consult"
+    website: "https://sbfconsult.com/"
+date-released: "2026-12-23"
+url: "https://sbfconsult.com/en/reaction/"
+license: CC-BY-4.0
